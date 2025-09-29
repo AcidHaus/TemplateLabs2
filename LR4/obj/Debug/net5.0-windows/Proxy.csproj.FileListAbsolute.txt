@@ -1,0 +1,42 @@
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR4\bin\Debug\net5.0-windows\Proxy.exe
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR4\bin\Debug\net5.0-windows\Proxy.deps.json
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR4\bin\Debug\net5.0-windows\Proxy.runtimeconfig.json
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR4\bin\Debug\net5.0-windows\Proxy.runtimeconfig.dev.json
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR4\bin\Debug\net5.0-windows\Proxy.dll
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR4\bin\Debug\net5.0-windows\Proxy.pdb
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR4\obj\Debug\net5.0-windows\MainWindow.g.cs
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR4\obj\Debug\net5.0-windows\App.g.cs
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR4\obj\Debug\net5.0-windows\Proxy_MarkupCompile.cache
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR4\obj\Debug\net5.0-windows\Proxy_MarkupCompile.lref
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR4\obj\Debug\net5.0-windows\MainWindow.baml
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR4\obj\Debug\net5.0-windows\Proxy.g.resources
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR4\obj\Debug\net5.0-windows\Proxy.GeneratedMSBuildEditorConfig.editorconfig
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR4\obj\Debug\net5.0-windows\Proxy.AssemblyInfoInputs.cache
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR4\obj\Debug\net5.0-windows\Proxy.AssemblyInfo.cs
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR4\obj\Debug\net5.0-windows\Proxy.csproj.CoreCompileInputs.cache
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR4\obj\Debug\net5.0-windows\Proxy.dll
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR4\obj\Debug\net5.0-windows\refint\Proxy.dll
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR4\obj\Debug\net5.0-windows\Proxy.pdb
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR4\obj\Debug\net5.0-windows\Proxy.genruntimeconfig.cache
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR4\obj\Debug\net5.0-windows\ref\Proxy.dll
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR4\bin\Debug\net5.0-windows\Proxy.exe
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR4\bin\Debug\net5.0-windows\Proxy.deps.json
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR4\bin\Debug\net5.0-windows\Proxy.runtimeconfig.json
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR4\bin\Debug\net5.0-windows\Proxy.runtimeconfig.dev.json
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR4\bin\Debug\net5.0-windows\Proxy.dll
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR4\bin\Debug\net5.0-windows\Proxy.pdb
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR4\obj\Debug\net5.0-windows\MainWindow.g.cs
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR4\obj\Debug\net5.0-windows\App.g.cs
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR4\obj\Debug\net5.0-windows\Proxy_MarkupCompile.cache
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR4\obj\Debug\net5.0-windows\Proxy_MarkupCompile.lref
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR4\obj\Debug\net5.0-windows\MainWindow.baml
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR4\obj\Debug\net5.0-windows\Proxy.g.resources
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR4\obj\Debug\net5.0-windows\Proxy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR4\obj\Debug\net5.0-windows\Proxy.AssemblyInfoInputs.cache
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR4\obj\Debug\net5.0-windows\Proxy.AssemblyInfo.cs
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR4\obj\Debug\net5.0-windows\Proxy.csproj.CoreCompileInputs.cache
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR4\obj\Debug\net5.0-windows\Proxy.dll
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR4\obj\Debug\net5.0-windows\refint\Proxy.dll
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR4\obj\Debug\net5.0-windows\Proxy.pdb
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR4\obj\Debug\net5.0-windows\Proxy.genruntimeconfig.cache
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR4\obj\Debug\net5.0-windows\ref\Proxy.dll

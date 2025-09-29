@@ -1,0 +1,28 @@
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR6\bin\Debug\net8.0\LR6.exe
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR6\bin\Debug\net8.0\LR6.deps.json
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR6\bin\Debug\net8.0\LR6.runtimeconfig.json
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR6\bin\Debug\net8.0\LR6.dll
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR6\bin\Debug\net8.0\LR6.pdb
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR6\obj\Debug\net8.0\LR6.GeneratedMSBuildEditorConfig.editorconfig
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR6\obj\Debug\net8.0\LR6.AssemblyInfoInputs.cache
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR6\obj\Debug\net8.0\LR6.AssemblyInfo.cs
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR6\obj\Debug\net8.0\LR6.csproj.CoreCompileInputs.cache
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR6\obj\Debug\net8.0\LR6.dll
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR6\obj\Debug\net8.0\refint\LR6.dll
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR6\obj\Debug\net8.0\LR6.pdb
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR6\obj\Debug\net8.0\LR6.genruntimeconfig.cache
+H:\МИЭТ\Обучение\6 семестр\PIAPS\LR6\obj\Debug\net8.0\ref\LR6.dll
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR6\bin\Debug\net8.0\LR6.exe
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR6\bin\Debug\net8.0\LR6.deps.json
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR6\bin\Debug\net8.0\LR6.runtimeconfig.json
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR6\bin\Debug\net8.0\LR6.dll
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR6\bin\Debug\net8.0\LR6.pdb
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR6\obj\Debug\net8.0\LR6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR6\obj\Debug\net8.0\LR6.AssemblyInfoInputs.cache
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR6\obj\Debug\net8.0\LR6.AssemblyInfo.cs
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR6\obj\Debug\net8.0\LR6.csproj.CoreCompileInputs.cache
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR6\obj\Debug\net8.0\LR6.dll
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR6\obj\Debug\net8.0\refint\LR6.dll
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR6\obj\Debug\net8.0\LR6.pdb
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR6\obj\Debug\net8.0\LR6.genruntimeconfig.cache
+C:\Users\Сергей\OneDrive\Документы\1VUZ\sem6\arch\LR6\obj\Debug\net8.0\ref\LR6.dll

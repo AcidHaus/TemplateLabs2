@@ -1,0 +1,218 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0421\u0435\u0440\u0433\u0435\u0439\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1VUZ\\sem6\\arch\\LR5\\LR5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D5AF74BF-B8E3-4A66-A0DF-A3101CA104F9}|LR5.csproj|c:\\users\\\u0441\u0435\u0440\u0433\u0435\u0439\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1vuz\\sem6\\arch\\lr5\\lr5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5AF74BF-B8E3-4A66-A0DF-A3101CA104F9}|LR5.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5AF74BF-B8E3-4A66-A0DF-A3101CA104F9}|LR5.csproj|c:\\users\\\u0441\u0435\u0440\u0433\u0435\u0439\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1vuz\\sem6\\arch\\lr5\\lr5\\expression.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5AF74BF-B8E3-4A66-A0DF-A3101CA104F9}|LR5.csproj|solutionrelative:expression.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5AF74BF-B8E3-4A66-A0DF-A3101CA104F9}|LR5.csproj|c:\\users\\\u0441\u0435\u0440\u0433\u0435\u0439\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1vuz\\sem6\\arch\\lr5\\lr5\\concreteinterpreters\\removedotsinterpreter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5AF74BF-B8E3-4A66-A0DF-A3101CA104F9}|LR5.csproj|solutionrelative:concreteinterpreters\\removedotsinterpreter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5AF74BF-B8E3-4A66-A0DF-A3101CA104F9}|LR5.csproj|c:\\users\\\u0441\u0435\u0440\u0433\u0435\u0439\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1vuz\\sem6\\arch\\lr5\\lr5\\concreteinterpreters\\quotesreplacerinterpreter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5AF74BF-B8E3-4A66-A0DF-A3101CA104F9}|LR5.csproj|solutionrelative:concreteinterpreters\\quotesreplacerinterpreter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5AF74BF-B8E3-4A66-A0DF-A3101CA104F9}|LR5.csproj|c:\\users\\\u0441\u0435\u0440\u0433\u0435\u0439\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1vuz\\sem6\\arch\\lr5\\lr5\\concreteinterpreters\\spacespunctuationremoverinterpreter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5AF74BF-B8E3-4A66-A0DF-A3101CA104F9}|LR5.csproj|solutionrelative:concreteinterpreters\\spacespunctuationremoverinterpreter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5AF74BF-B8E3-4A66-A0DF-A3101CA104F9}|LR5.csproj|c:\\users\\\u0441\u0435\u0440\u0433\u0435\u0439\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1vuz\\sem6\\arch\\lr5\\lr5\\concreteinterpreters\\removeextralinesinterpreter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5AF74BF-B8E3-4A66-A0DF-A3101CA104F9}|LR5.csproj|solutionrelative:concreteinterpreters\\removeextralinesinterpreter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5AF74BF-B8E3-4A66-A0DF-A3101CA104F9}|LR5.csproj|c:\\users\\\u0441\u0435\u0440\u0433\u0435\u0439\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1vuz\\sem6\\arch\\lr5\\lr5\\concreteinterpreters\\replacehypheninterpreter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5AF74BF-B8E3-4A66-A0DF-A3101CA104F9}|LR5.csproj|solutionrelative:concreteinterpreters\\replacehypheninterpreter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5AF74BF-B8E3-4A66-A0DF-A3101CA104F9}|LR5.csproj|c:\\users\\\u0441\u0435\u0440\u0433\u0435\u0439\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1vuz\\sem6\\arch\\lr5\\lr5\\concreteinterpreters\\removeextraspacesinterpreter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5AF74BF-B8E3-4A66-A0DF-A3101CA104F9}|LR5.csproj|solutionrelative:concreteinterpreters\\removeextraspacesinterpreter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5AF74BF-B8E3-4A66-A0DF-A3101CA104F9}|LR5.csproj|c:\\users\\\u0441\u0435\u0440\u0433\u0435\u0439\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1vuz\\sem6\\arch\\lr5\\lr5\\texteditorinterpreter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5AF74BF-B8E3-4A66-A0DF-A3101CA104F9}|LR5.csproj|solutionrelative:texteditorinterpreter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 348,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RemoveDotsInterpreter.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0435\u0440\u0433\u0435\u0439\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1VUZ\\sem6\\arch\\LR5\\LR5\\ConcreteInterpreters\\RemoveDotsInterpreter.cs",
+              "RelativeDocumentMoniker": "ConcreteInterpreters\\RemoveDotsInterpreter.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0435\u0440\u0433\u0435\u0439\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1VUZ\\sem6\\arch\\LR5\\LR5\\ConcreteInterpreters\\RemoveDotsInterpreter.cs",
+              "RelativeToolTip": "ConcreteInterpreters\\RemoveDotsInterpreter.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAswA0AAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-20T07:01:13.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QuotesReplacerInterpreter.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0435\u0440\u0433\u0435\u0439\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1VUZ\\sem6\\arch\\LR5\\LR5\\ConcreteInterpreters\\QuotesReplacerInterpreter.cs",
+              "RelativeDocumentMoniker": "ConcreteInterpreters\\QuotesReplacerInterpreter.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0435\u0440\u0433\u0435\u0439\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1VUZ\\sem6\\arch\\LR5\\LR5\\ConcreteInterpreters\\QuotesReplacerInterpreter.cs",
+              "RelativeToolTip": "ConcreteInterpreters\\QuotesReplacerInterpreter.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-23T08:04:43.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReplaceHyphenInterpreter.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0435\u0440\u0433\u0435\u0439\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1VUZ\\sem6\\arch\\LR5\\LR5\\ConcreteInterpreters\\ReplaceHyphenInterpreter.cs",
+              "RelativeDocumentMoniker": "ConcreteInterpreters\\ReplaceHyphenInterpreter.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0435\u0440\u0433\u0435\u0439\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1VUZ\\sem6\\arch\\LR5\\LR5\\ConcreteInterpreters\\ReplaceHyphenInterpreter.cs",
+              "RelativeToolTip": "ConcreteInterpreters\\ReplaceHyphenInterpreter.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-23T08:04:58.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SpacesPunctuationRemoverInterpreter.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0435\u0440\u0433\u0435\u0439\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1VUZ\\sem6\\arch\\LR5\\LR5\\ConcreteInterpreters\\SpacesPunctuationRemoverInterpreter.cs",
+              "RelativeDocumentMoniker": "ConcreteInterpreters\\SpacesPunctuationRemoverInterpreter.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0435\u0440\u0433\u0435\u0439\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1VUZ\\sem6\\arch\\LR5\\LR5\\ConcreteInterpreters\\SpacesPunctuationRemoverInterpreter.cs",
+              "RelativeToolTip": "ConcreteInterpreters\\SpacesPunctuationRemoverInterpreter.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAswBUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-23T08:04:02.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0435\u0440\u0433\u0435\u0439\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1VUZ\\sem6\\arch\\LR5\\LR5\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0435\u0440\u0433\u0435\u0439\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1VUZ\\sem6\\arch\\LR5\\LR5\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAwwBcAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-23T08:57:43.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Expression.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0435\u0440\u0433\u0435\u0439\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1VUZ\\sem6\\arch\\LR5\\LR5\\Expression.cs",
+              "RelativeDocumentMoniker": "Expression.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0435\u0440\u0433\u0435\u0439\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1VUZ\\sem6\\arch\\LR5\\LR5\\Expression.cs",
+              "RelativeToolTip": "Expression.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-23T08:17:50.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RemoveExtraLinesInterpreter.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0435\u0440\u0433\u0435\u0439\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1VUZ\\sem6\\arch\\LR5\\LR5\\ConcreteInterpreters\\RemoveExtraLinesInterpreter.cs",
+              "RelativeDocumentMoniker": "ConcreteInterpreters\\RemoveExtraLinesInterpreter.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0435\u0440\u0433\u0435\u0439\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1VUZ\\sem6\\arch\\LR5\\LR5\\ConcreteInterpreters\\RemoveExtraLinesInterpreter.cs",
+              "RelativeToolTip": "ConcreteInterpreters\\RemoveExtraLinesInterpreter.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAAABQAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-23T08:02:46.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RemoveExtraSpacesInterpreter.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0435\u0440\u0433\u0435\u0439\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1VUZ\\sem6\\arch\\LR5\\LR5\\ConcreteInterpreters\\RemoveExtraSpacesInterpreter.cs",
+              "RelativeDocumentMoniker": "ConcreteInterpreters\\RemoveExtraSpacesInterpreter.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0435\u0440\u0433\u0435\u0439\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1VUZ\\sem6\\arch\\LR5\\LR5\\ConcreteInterpreters\\RemoveExtraSpacesInterpreter.cs",
+              "RelativeToolTip": "ConcreteInterpreters\\RemoveExtraSpacesInterpreter.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-23T08:05:28.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TextEditorInterpreter.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0435\u0440\u0433\u0435\u0439\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1VUZ\\sem6\\arch\\LR5\\LR5\\TextEditorInterpreter.cs",
+              "RelativeDocumentMoniker": "TextEditorInterpreter.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0435\u0440\u0433\u0435\u0439\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\1VUZ\\sem6\\arch\\LR5\\LR5\\TextEditorInterpreter.cs",
+              "RelativeToolTip": "TextEditorInterpreter.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-23T08:00:34.031Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 178,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

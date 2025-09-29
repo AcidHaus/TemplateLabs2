@@ -1,0 +1,16 @@
+H:\8211848\6 Sem\PIAPS\Lab3_PIAPS\Lab3_PIAPS\Lab3_PIAPS\obj\Debug\net5.0\Lab3_PIAPS.csproj.AssemblyReference.cache
+H:\8211848\6 Sem\PIAPS\Lab3_PIAPS\Lab3_PIAPS\Lab3_PIAPS\obj\Debug\net5.0\Lab3_PIAPS.GeneratedMSBuildEditorConfig.editorconfig
+H:\8211848\6 Sem\PIAPS\Lab3_PIAPS\Lab3_PIAPS\Lab3_PIAPS\obj\Debug\net5.0\Lab3_PIAPS.AssemblyInfoInputs.cache
+H:\8211848\6 Sem\PIAPS\Lab3_PIAPS\Lab3_PIAPS\Lab3_PIAPS\obj\Debug\net5.0\Lab3_PIAPS.AssemblyInfo.cs
+H:\8211848\6 Sem\PIAPS\Lab3_PIAPS\Lab3_PIAPS\Lab3_PIAPS\obj\Debug\net5.0\Lab3_PIAPS.csproj.CoreCompileInputs.cache
+H:\8211848\6 Sem\PIAPS\Lab3_PIAPS\Lab3_PIAPS\Lab3_PIAPS\bin\Debug\net5.0\Lab3_PIAPS.exe
+H:\8211848\6 Sem\PIAPS\Lab3_PIAPS\Lab3_PIAPS\Lab3_PIAPS\bin\Debug\net5.0\Lab3_PIAPS.deps.json
+H:\8211848\6 Sem\PIAPS\Lab3_PIAPS\Lab3_PIAPS\Lab3_PIAPS\bin\Debug\net5.0\Lab3_PIAPS.runtimeconfig.json
+H:\8211848\6 Sem\PIAPS\Lab3_PIAPS\Lab3_PIAPS\Lab3_PIAPS\bin\Debug\net5.0\Lab3_PIAPS.runtimeconfig.dev.json
+H:\8211848\6 Sem\PIAPS\Lab3_PIAPS\Lab3_PIAPS\Lab3_PIAPS\bin\Debug\net5.0\Lab3_PIAPS.dll
+H:\8211848\6 Sem\PIAPS\Lab3_PIAPS\Lab3_PIAPS\Lab3_PIAPS\bin\Debug\net5.0\ref\Lab3_PIAPS.dll
+H:\8211848\6 Sem\PIAPS\Lab3_PIAPS\Lab3_PIAPS\Lab3_PIAPS\bin\Debug\net5.0\Lab3_PIAPS.pdb
+H:\8211848\6 Sem\PIAPS\Lab3_PIAPS\Lab3_PIAPS\Lab3_PIAPS\obj\Debug\net5.0\Lab3_PIAPS.dll
+H:\8211848\6 Sem\PIAPS\Lab3_PIAPS\Lab3_PIAPS\Lab3_PIAPS\obj\Debug\net5.0\ref\Lab3_PIAPS.dll
+H:\8211848\6 Sem\PIAPS\Lab3_PIAPS\Lab3_PIAPS\Lab3_PIAPS\obj\Debug\net5.0\Lab3_PIAPS.pdb
+H:\8211848\6 Sem\PIAPS\Lab3_PIAPS\Lab3_PIAPS\Lab3_PIAPS\obj\Debug\net5.0\Lab3_PIAPS.genruntimeconfig.cache

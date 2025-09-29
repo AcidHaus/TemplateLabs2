@@ -1,0 +1,19 @@
+﻿<Window x:Class="Lab4_PIAPS.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Lab4_PIAPS"
+        mc:Ignorable="d"
+        Title="Primitive graphic redactor" Height="450" Width="800"
+        Background="LightGray"
+        MouseDoubleClick="InsertImage">
+    <Grid>
+
+        <Canvas Width="750" Height="350"
+                Name="canvas" 
+                Background="White" 
+                MouseLeftButtonDown="CreateEmptyRect">
+        </Canvas>
+    </Grid>
+</Window>
